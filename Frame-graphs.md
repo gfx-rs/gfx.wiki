@@ -6,3 +6,7 @@
 * [Yuriy O’Donnell, *FrameGraph: Extensible Rendering Architecture in Frostbite*, GDC 2017](https://www.ea.com/frostbite/news/framegraph-extensible-rendering-architecture-in-frostbite)
 * [*Render graphs and Vulkan — a deep dive*, 2017](http://themaister.net/blog/2017/08/15/render-graphs-and-vulkan-a-deep-dive/)
 * [*Vulkan - Fast Paths*, GDC 2016](http://32ipi028l5q82yhj72224m8j.wpengine.netdna-cdn.com/wp-content/uploads/2016/03/VulkanFastPaths.pdf)
+
+Projects:
+* https://github.com/Themaister/Granite
+* https://github.com/acdemiralp/fg
