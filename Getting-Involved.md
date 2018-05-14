@@ -15,13 +15,10 @@ Now that we explained how to [draw an owl](http://i0.kym-cdn.com/photos/images/o
   - Warden [test framework](https://github.com/gfx-rs/gfx/pull/1589):
     - add support for missing features
     - write more tests
-  - WebGPU [prototype](https://github.com/kvark/webgpu-servo): needs overall architecture review, IPC logic rewrite, many basic improvements to fit the portability and security requirements of the Web.
-    - WebAssembly compatibility investigation
-    - extra bonus for addressing some of the [rspirv](https://github.com/google/rspirv) issues. We hope to eventually use Rust for shader sanitation and translation, while currently using [SPIRV-Cross](https://github.com/grovesNL/spirv_cross).
-  - Vulkan Portability [prototype](https://github.com/gfx-rs/portability): the beginning is there, way more needs to be done. This is supposed to be more of a mechanical task, with major concerns resolved conceptually. End goals are:
+  - Vulkan Portability [prototype](https://github.com/gfx-rs/portability): get more Vulkan CTS coverage passing:
     - hook up to Ash, Vulkano, C applications of your choice
-    - pass Khronos conformance test suite
+    - build and run CTS, pick a section of your choice with failures/crashes and fix it
   - Higher level stuff
-    - test and improve [gfx-mem](https://github.com/gfx-rs/gfx-mem)
+    - test and improve [gfx-mem](https://github.com/gfx-rs/gfx-memory)
     - check out [xfg-rs](https://github.com/omni-viral/xfg-rs), or build your own framegraph based on [these materials](https://github.com/gfx-rs/gfx/wiki/Frame-graphs)
 
