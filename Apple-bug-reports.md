@@ -11,7 +11,7 @@
   - _40769756_: slice aliasing for layered rendering
   - _40772035_: rgba32 clears
   - ~~_40476045_~~: `cannot have global constructors (llvm.global_ctors)` in compute
-    - closed as duplicate of 35908470
+    - closed as duplicate of _35908470_
     - should be available in macOS 10.14 beta
   - _40506294_: querying support between feature sets/OS versions/how to know whether certain selectors such as [`buffers`](https://developer.apple.com/documentation/metal/mtlcomputepipelinedescriptor/2879269-buffers?language=objc) are available)
   - ~~_40152566_~~: clarification on `copyFromBuffer` 4-byte alignment
