@@ -10,6 +10,8 @@
   - _40355147_: format aliasing for texture copies
   - _40769756_: slice aliasing for layered rendering
   - _40772035_: rgba32 clears
+
+**grovesNL**:
   - ~~_40476045_~~: `cannot have global constructors (llvm.global_ctors)` in compute
     - closed as duplicate of _35908470_
     - should be available in macOS 10.14 beta
