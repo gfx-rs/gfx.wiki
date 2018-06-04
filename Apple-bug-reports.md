@@ -8,3 +8,4 @@
   - workaround provided
 - _40355147_: format aliasing for texture copies
 - _40769756_: slice aliasing for layered rendering
+- _40772035_: rgba32 clears
