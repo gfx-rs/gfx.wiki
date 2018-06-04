@@ -1,0 +1,10 @@
+- ~~_39726760_~~: getting the maximum command buffer count supported by a queue
+  - closed as fixed (the constructor now properly respects the given maximum)
+  - but no actual query is added
+- _39939902_: document thread safety
+- _40708496_: overheating with GPU capture open
+- ~~40574782~~: viewport depth ranges
+  - only affects macOS 10.13 and earlier on Intel GPUs
+  - workaround provided
+- _40355147_: format aliasing for texture copies
+- _40769756_: slice aliasing for layered rendering
