@@ -7,6 +7,7 @@
   - ~~_40574782_~~: viewport depth ranges
     - only affects macOS 10.13 and earlier on Intel GPUs
     - workaround provided
+  - _40849018_: depth copies
   - _40355147_: format aliasing for texture copies
   - _40769756_: slice aliasing for layered rendering
   - _40772035_: rgba32 clears
