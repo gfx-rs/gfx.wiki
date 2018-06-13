@@ -11,7 +11,8 @@
   - _40355147_: format aliasing for texture copies
   - _40769756_: slice aliasing for layered rendering
   - _40772035_: rgba32 clears
-  - _40918896_: shader internal compiler error
+  - ~~_40918896_~~: shader internal compiler error
+    - fixed in 10.14
 
 **grovesNL**:
   - ~~_40476045_~~: `cannot have global constructors (llvm.global_ctors)` in compute
