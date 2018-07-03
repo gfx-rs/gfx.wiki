@@ -13,6 +13,7 @@
   - _40772035_: rgba32 clears
   - ~~_40918896_~~: shader internal compiler error
     - fixed in 10.14
+  - _41773990_: committed command buffer still releases it's tracked resources
 
 **grovesNL**:
   - ~~_40476045_~~: `cannot have global constructors (llvm.global_ctors)` in compute
