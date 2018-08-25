@@ -31,3 +31,4 @@
     - same as ~~_39726760_~~
   - _39822474_: clarification on maximum texture size/how to query
     - textures larger than stated maximum buffer size are possible
+  - 43707452: clarification of `lodAverage` macOS support
