@@ -15,9 +15,11 @@
     - fixed in 10.14
   - _41773990_: non-tracking command buffer still releases the resources used
   - _41852798_: command buffer releases the tracked resources twice
+  - _43471372_: driver PSO caching effect on performance
+  - _44082896_: dual-source blending on Intel
 
 **grovesNL**:
-  - ~~_40476045_~~: `cannot have global constructors (llvm.global_ctors)` in compute
+  - ~~_40476045_~~: "cannot have global constructors (`llvm.global_ctors)" in compute
     - closed as duplicate of _35908470_
     - should be available in macOS 10.14 beta
   - _40506294_: querying support between feature sets/OS versions/how to know whether certain selectors such as [`buffers`](https://developer.apple.com/documentation/metal/mtlcomputepipelinedescriptor/2879269-buffers?language=objc) are available)
