@@ -2,6 +2,7 @@
   - ~~_39726760_~~: getting the maximum command buffer count supported by a queue
     - closed as fixed (the constructor now properly respects the given maximum)
     - but no actual query is added
+  - _44665087_: discard command buffers
   - _39939902_: document thread safety
   - _40708496_: overheating with GPU capture open
   - ~~_40574782_~~: viewport depth ranges
