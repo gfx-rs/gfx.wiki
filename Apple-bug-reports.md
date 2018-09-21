@@ -14,6 +14,7 @@
   - _40772035_: rgba32 clears
   - ~~_40918896_~~: shader internal compiler error
     - fixed in 10.14
+    - no workaround available, but it seems to mostly occur when using function constants in a particular way - may need to disable or heavily restrict usage of specialization constants in versions less than 10.14
   - _41773990_: non-tracking command buffer still releases the resources used
   - _41852798_: command buffer releases the tracked resources twice
   - _43471372_: driver PSO caching effect on performance
