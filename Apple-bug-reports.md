@@ -20,6 +20,7 @@
   - _41852798_: command buffer releases the tracked resources twice
   - _43471372_: driver PSO caching effect on performance
   - _44082896_: dual-source blending on Intel
+  - _48871262_: display stuttering with no v-sync
 
 **grovesNL**:
   - ~~_40476045_~~: "cannot have global constructors (`llvm.global_ctors)" in compute
