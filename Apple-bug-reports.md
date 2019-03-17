@@ -21,6 +21,7 @@
   - _43471372_: driver PSO caching effect on performance
   - _44082896_: dual-source blending on Intel
   - _48871262_: display stuttering with no v-sync
+  - _48911699_: multi-layer depth on NVidia
 
 **grovesNL**:
   - ~~_40476045_~~: "cannot have global constructors (`llvm.global_ctors)" in compute
