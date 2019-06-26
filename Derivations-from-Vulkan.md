@@ -4,7 +4,9 @@ gfx-hal is modeled after Vulkan API. For the most part, one can find an answer t
 
 It's idiomatic in Rust to work with iterators and borrowing. All of our function signatures that work with arrays/lists of data are therefore accepting generic iterators instead of slices. Sometimes, it makes the signatures hard to read, but that allows us to have less overhead when called from higher-level libraries, which typically have their own (bigger) objects corresponding to GPU primitives.
 
-Correspondingly, all the GPU primitives we expose are opaque non-cloneable objects. If users need to share them between threads, they need to use the regular Rust means to do so: `Arc`, `Mutex`, etc. Exposing the objects this way allows us to rely more on the mutability (as in "&mut self") and `Sync` features of the language.
+## Handles
+All the GPU primitives we expose are opaque, non-cloneable objects compared to Vulkan's handles. If users need to share them between threads, they need to use the regular Rust means to do so: `Arc`, `Mutex`, etc. Exposing the objects this way allows us to rely more on the mutability (as in "&mut self") and `Sync` features of the language.
+Destruction methods take ownership of the primitives.
 
 ## Some Vulkan Portable limitations
 
