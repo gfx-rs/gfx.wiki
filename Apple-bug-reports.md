@@ -23,6 +23,7 @@
   - _48871262_: display stuttering with no v-sync
   - _48911699_: multi-layer depth on NVidia
   - _6121407_: memory stomp with `MTLCaptureManager`
+  - _7469288_: atomic operations are ignored in the fragment shader
 
 **grovesNL**:
   - ~~_40476045_~~: "cannot have global constructors (`llvm.global_ctors)" in compute
