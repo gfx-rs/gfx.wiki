@@ -20,6 +20,9 @@ comb.copy_image_to_buffer(...); // transfer
 comb.set_compute_pipeline(...); // compute
 ```
 
+### Memory aliasing
+We don't use Metal memory aliasing, so be prepared to see your alias-optimized application to perform slower.
+
 ### Render passes
 Beginning a render pass is an exceptionally heavy operation in Metal. Additionally, the backend resets all the relevant state that exists in Vulkan but doesn't exist (outside of a render pass) in Metal. Therefore, try to set all the relevant state (viewports, scissors, pipelines, descriptor sets, etc) before starting a render pass.
 
