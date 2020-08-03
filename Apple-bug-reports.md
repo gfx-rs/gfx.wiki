@@ -26,6 +26,7 @@
   - _7469288_: atomic operations are ignored in the fragment shader
   - ~~_FB7701997_~~: depth testing not working
     - invalid test case, everything works properly otherwise
+  - _FB8247902_: debug shaders linked with `newLibraryWithSource`
 
 **grovesNL**:
   - ~~_40476045_~~: "cannot have global constructors (`llvm.global_ctors)" in compute
