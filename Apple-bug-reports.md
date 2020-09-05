@@ -45,3 +45,6 @@
     - textures larger than stated maximum buffer size are possible
   - ~~_43707452_~~: clarification of `lodAverage` macOS support
     - `lodAverage` isn't supported on macOS at all
+
+**Vulkan Portability subroup**
+  - https://github.com/KhronosGroup/Vulkan-Portability/wiki/List-of-Vulkan-compatible-feature-requests-to-Apple
