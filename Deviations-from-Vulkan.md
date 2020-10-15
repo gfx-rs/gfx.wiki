@@ -23,4 +23,4 @@ For example, `TRIANGLE_FAN` primitive topology is missing. These are in process 
 
 ## Swapchain
 
-We are setting up an [alternative swapchain API](https://github.com/gfx-rs/gfx/issues/2863) given that "VK_swapchain_KHR" is extremely tricky to map properly to other platforms.
+We have a [simplified swapchain API](https://github.com/gfx-rs/gfx/issues/2863) given that "VK_swapchain_KHR" is extremely tricky to map properly to other platforms. In our current API, you can only render into swapchain, and nothing else.
