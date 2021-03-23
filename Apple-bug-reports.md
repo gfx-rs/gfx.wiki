@@ -27,6 +27,7 @@
   - ~~_FB7701997_~~: depth testing not working
     - invalid test case, everything works properly otherwise
   - _FB8247902_: debug shaders linked with `newLibraryWithSource`
+  - _FB9051931_: `atan2(1, 0)` weirdness
 
 **grovesNL**:
   - ~~_40476045_~~: "cannot have global constructors (`llvm.global_ctors)" in compute
