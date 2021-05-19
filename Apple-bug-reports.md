@@ -49,3 +49,4 @@
 
 **Vulkan Portability subroup**
   - https://github.com/KhronosGroup/Vulkan-Portability/wiki/List-of-Vulkan-compatible-feature-requests-to-Apple
+  - https://github.com/KhronosGroup/Vulkan-Portability/issues/26#issuecomment-843467754
